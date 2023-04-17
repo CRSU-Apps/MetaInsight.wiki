@@ -37,7 +37,7 @@
 - When analysing the default datasets, the default ranking options have been selected such that analysis results are interpretable in the first instance.
 
 ### Version history implemented with GitHub 
-- As of 19 February 2021, the complete code for MetaInsight is available on GitHub [https://github.com/CRSU-Apps/MetaInsight] with active version control to see detailed update history.
+- As of 19 February 2021, the complete code for MetaInsight is available on GitHub, https://github.com/CRSU-Apps/MetaInsight, with active version control to see detailed update history.
 
 ### New link for MetaInsight from 12 Aug 2020 (v3.1.4) 
 - Please note that MetaInsight has a new web address now: https://crsu.shinyapps.io/MetaInsight/. This is because we combined the binary and continuous app together into one app in March 2020. Hence, to eliminate confusion, we thought it would be good to give it a new link. This will replace the previous links, including https://crsu.shinyapps.io/MetaInsight_continuous2/ and https://crsu.shinyapps.io/MetaInsight_binary2/. For the time being, the previous links will still be working but will automatically redirect to the new link.
