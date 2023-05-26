@@ -17,7 +17,7 @@ If step 4 does not work, or you need to run MetaInsight when you do not have an 
 ---
 
 * Download the latest version of [MetaInsight](https://github.com/CRSU-Apps/MetaInsight). Click on code -> Download ZIP to download all the files. Unzip the folder (likely automatically named ‘Metalnsight-main’). You can move or rename this file if you wish but **do not change the file structure within this folder**  
-* The MetaInsight app requires a number of R packages to run. Open R Studio and click File -> Open File to open the file named ‘MetaInsight_new_user.R’  contained within the Github folder downloaded in Step 4. Run this file by selecting all the lines of code and clicking ‘Run’. This will take some time to install all the packages; while R is still working, a red ‘Stop’ symbol will appear within the console.  Wait until this disappears before moving to the next step.  
+* The MetaInsight app requires a number of R packages to run. Open R Studio and click File -> Open File to open the file named ‘packages.R’  contained within the Github folder downloaded in Step 4. Run this file by selecting all the lines of code and clicking ‘Run’. This will take some time to install all the packages; while R is still working, a red ‘Stop’ symbol will appear within the console.  Wait until this disappears before moving to the next step.  
 * In RStudio, click File -> open file to open either ‘server.R’ or ‘ui.R’  
 * Launch the MetaInsight app by clicking on ‘Run app’  
 
