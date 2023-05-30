@@ -6,39 +6,44 @@ This guide is designed to for users who wish to run MetaInsight on their own mac
 2. Download and install [R Studio](https://posit.co/download/rstudio-desktop/) (free version)  
 3. Download and install the latest version of [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Windows/) (or [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Mac%20OS%20X/) if using a Mac)  
 4. The MetaInsight app requires a number of R packages to run. Open RStudio and copy and paste into the console the following:
->install.packages("remotes")  
->remotes::install_github("audrey-b/BUGSnet")  
 
->install.packages("cowplot")  
->install.packages("data.table")  
->install.packages("dplyr")  
->install.packages("DT")  
->install.packages("gemtc")  
->install.packages("ggiraphExtra")  
->install.packages("ggplot2")  
->install.packages("ggrepel")  
->install.packages("knitr")  
->install.packages("magick")  
->install.packages("metafor")  
->install.packages("netmeta")  
->install.packages("patchwork")  
->install.packages("plotly")  
->install.packages("plyr")  
->install.packages("rmarkdown")  
->install.packages("shiny")   
->install.packages("shinyAce")  
->install.packages("shinyalert")  
->install.packages("shinyBS")  
->install.packages("shinycssloaders")  
->install.packages("shinydashboard")  
->install.packages("shinyjs")  
->install.packages("shinyWidgets")  
->install.packages("tidyr")  
+```
+install.packages("remotes")  
+remotes::install_github("audrey-b/BUGSnet")  
+install.packages("cowplot")  
+install.packages("data.table")  
+install.packages("dplyr")  
+install.packages("DT")  
+install.packages("gemtc")  
+install.packages("ggiraphExtra")  
+install.packages("ggplot2")  
+install.packages("ggrepel")  
+install.packages("knitr")  
+install.packages("magick")  
+install.packages("metafor")  
+install.packages("netmeta")  
+install.packages("patchwork")  
+install.packages("plotly")  
+install.packages("plyr")  
+install.packages("rmarkdown")  
+install.packages("shiny")  
+install.packages("shinyAce")  
+install.packages("shinyalert")  
+install.packages("shinyBS")  
+install.packages("shinycssloaders")  
+install.packages("shinydashboard")  
+install.packages("shinyjs")  
+install.packages("shinyWidgets")  
+install.packages("tidyr")  
+```
 
 It will take some time to install all the packages; while R is still working, a red ‘Stop’ symbol will appear within the console.  Wait until this disappears before moving to the next step.
 
-5. Copy and paste into the console the command: 
-> shiny::runGitHub('MetaInsight', 'CRSU-Apps')
+5. Copy and paste into the console the command:   
+
+```
+shiny::runGitHub('MetaInsight', 'CRSU-Apps')
+```
  
 MetaInsight should then open.
 
