@@ -5,7 +5,7 @@ This guide is designed to for users who wish to run MetaInsight on their own mac
 1. Download and install R from [CRAN](https://cran.r-project.org/)  
 2. Download and install [R Studio](https://posit.co/download/rstudio-desktop/) (free version)  
 3. Download and install the latest version of [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Windows/) (or [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Mac%20OS%20X/) if using a Mac)  
-4. The MetaInsight app requires a number of R packages to run. Open RStudio and copy and paste into the console to following:
+4. The MetaInsight app requires a number of R packages to run. Open RStudio and copy and paste into the console the following:
 >install.packages("remotes")  
 >remotes::install_github("audrey-b/BUGSnet")  
 
