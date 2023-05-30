@@ -8,9 +8,9 @@ This guide is designed to for users who wish to run MetaInsight on their own mac
 4. Open RStudio and copy and paste into the console the command: 
 > shiny::runGitHub('MetaInsight', 'CRSU-Apps')
  
-Wait while the required packages are automatically downloaded and installed (this may take some time) and then MetaInsight should open.
-
 <img width="607" alt="Screenshot 2023-05-26 at 16 09 48" src="https://github.com/CRSU-Apps/MetaInsight/assets/98603626/04a51160-da1a-4c13-b379-016d3dcc354f">
+
+Wait while the required packages are automatically downloaded and installed (this may take some time) and then MetaInsight should open.
 
 If step 4 does not work, or you need to run MetaInsight when you do not have an internet connection, try the additional steps below.
 
