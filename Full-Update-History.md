@@ -1,3 +1,7 @@
+### Minor update (21 April 2023 v4.1.0)
+- During a session, any data uploaded is cleared when switching between outcome types.
+- Compatibility improvements to code for future package dependencies updates.
+
 ### Major New Feature: Redesign of Bayesian Ranking Panel (10 February 2023 v4.0.0)
 - The Bayesian treatment ranking section has had a complete redesign including two newly developed plots and a multifaceted panel to interpret the results with other evidence.
 
