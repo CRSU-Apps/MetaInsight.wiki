@@ -1,3 +1,8 @@
+### Minor update (11 July 2023 v4.1.1)
+- ESMARConf 2023 video tutorial added in User Guide section
+- Minor updates to ui text, funding statement updated, full update history tab removed 
+- Tidying up of code and addition of SEO tags 
+
 ### Minor update (21 April 2023 v4.1.0)
 - During a session, any data uploaded is cleared when switching between outcome types.
 - Compatibility improvements to code for future package dependencies updates.
