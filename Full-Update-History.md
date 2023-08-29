@@ -1,5 +1,5 @@
 ### Minor update (29 August 2023 v5.1.0)
-- Removed summary forest pot matrix due to unresoved bugs
+- Removed summary forest pot matrix due to unresolved bugs
 
 ### Minor update (17 August 2023 v5.0.1)
 - Example data download buttons fixed
