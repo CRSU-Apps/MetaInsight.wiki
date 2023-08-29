@@ -1,3 +1,13 @@
+### Minor update (29 August 2023 v5.1.0)
+- Removed summary forest pot matrix due to unresoved bugs
+
+### Minor update (17 August 2023 v5.0.1)
+- Example data download buttons fixed
+
+### Data Upload Overhaul (15 August 2023 v5.0.0)
+- Data upload simplified to not require study IDs and separate treatment labels
+- Added summary forest plot matrix
+
 ### Minor update (11 July 2023 v4.2.0)
 - ESMARConf 2023 video tutorial added in User Guide section
 - Minor updates to ui text, funding statement updated, full update history tab removed 
