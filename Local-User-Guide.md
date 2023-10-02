@@ -61,4 +61,4 @@ If step 5 does not work, or you need to run MetaInsight when you do not have an 
 ---
 
 Last updated: October 2023  
-Thanks to Josie Sandercock for providing user feedback
+Thanks to Josie Sandercock for providing user feedback and contributing to the formation of this user guide
