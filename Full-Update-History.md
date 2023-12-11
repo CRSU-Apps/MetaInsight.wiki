@@ -1,3 +1,6 @@
+### Patch (07 December 2023 v5.1.1)
+- Fixed minor bugs regarding Bayesian ranking plot
+
 ### Minor update (29 August 2023 v5.1.0)
 - Removed summary forest pot matrix due to unresolved bugs
 
