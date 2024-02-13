@@ -8,6 +8,4 @@ Here you can find:
 
 * [Changelog](https://github.com/CRSU-Apps/MetaInsight/wiki/Full-Update-History) of updates to MetaInsight.
 
-* [Funding statement](https://github.com/CRSU-Apps/MetaInsight/wiki/Funding) of all our apps.
-
 * Our [privacy notice](https://github.com/CRSU-Apps/MetaInsight/wiki/Privacy-Notice).
