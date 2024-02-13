@@ -1,1 +1,0 @@
-# Funding of the CRSU Apps
