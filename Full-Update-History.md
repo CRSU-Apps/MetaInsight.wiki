@@ -1,3 +1,13 @@
+### Minor update (15 February 2024 v5.2.0)
+- Bug fix where data upload instructions were hidden.
+- Update to data upload to allow for arbitrary letter casing of column titles.
+- Added validation for data column titles with helpful messages.
+- Bug fix for treatment names being truncated in ranking download.
+- Moved continuous/binary selection to data upload page.
+- Update to data upload to accept `.xlsx` files.
+- Changed analytics cookie to use browser local storage.
+- Updated funding statements.
+
 ### Patch (02 January 2024 v5.1.2)
 - Reverted Google Analytics ID to old ID to hopefully fix analytics dropout.
 
@@ -17,7 +27,7 @@
 ### Minor update (11 July 2023 v4.2.0)
 - ESMARConf 2023 video tutorial added in User Guide section.
 - Minor updates to ui text, funding statement updated, full update history tab removed .
-- Tidying up of code and addition of SEO tags .
+- Tidying up of code and addition of SEO tags.
 
 ### Minor update (21 April 2023 v4.1.0)
 - During a session, any data uploaded is cleared when switching between outcome types.
