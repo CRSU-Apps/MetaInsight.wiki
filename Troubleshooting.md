@@ -39,6 +39,4 @@ Data checking advice:
 | 2.1 - Are you running node-splitting model when the app is disconnected?  | This is caused by the memory demanding computing process of the node splitting process in the app server on the web. If you use R/RStudio, this problem could be solved by downloading our code for the app on Github and running the app from your RStudio console. Link to the Github repository: https://github.com/CRSU-Apps/MetaInsight.  |
 | 2.2 Does the app keep disconnecting from the server when you upload your data?  | Please check all the formatting requirement of the app, and all the formatting advice on this trouble shooting page section A.  |
 
-**Contact details**
-
-Professor Alex Sutton - ajs22@leicester.ac.uk
+Contact the CRSU team at: apps@crsu.org.uk
