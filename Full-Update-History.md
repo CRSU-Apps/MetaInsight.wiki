@@ -1,3 +1,7 @@
+### Patch (16 April 2024 v5.2.1)
+- Troubleshooting tab now links to our troubleshooting wiki page.
+- Added logo to home page.
+
 ### Minor update (15 February 2024 v5.2.0)
 - Bug fix where data upload instructions were hidden.
 - Update to data upload to allow for arbitrary letter casing of column titles.
