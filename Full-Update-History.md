@@ -1,3 +1,6 @@
+### Patch (12 July 2024 v6.0.1)
+- Hot fix for colouring in the regression plot.
+
 ### Major update (10 July 2024 v6.0.0)
 - Added meta-regression. One covariate is allowed, which can be a new continuous or binary variable, or baseline risk. Two new graphs are available for meta-regression. The first displays the covariate values grouped by treatment and study. The second plots the covariate against relative treatment effects, with confidence regions and study-level contributions.
 
