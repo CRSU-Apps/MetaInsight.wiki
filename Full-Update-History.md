@@ -1,3 +1,10 @@
+### Patch (10 September 2024 v6.1.1)
+- Fix for issue where uploading data while no studies were excluded, caused the sensitivity analysis to throw an error due to the data not updating properly.
+
+### Minor update (30 August 2024 v6.1.0)
+- Fixed issue of nodesplit model run buttons not triggering any action.
+- Added disconnected network detection for uploaded data.
+
 ### Patch (12 July 2024 v6.0.1)
 - Hot fix for colouring in the regression plot.
 
