@@ -1,3 +1,8 @@
+### Minor update (18 October 2024 v6.2.0)
+ - New feature: summary forest plot as part of the frequentist analysis output
+ - Nodesplit model results are now presented as a plot with estimates being presented on the user-selected scale
+ - More flexibility in format of study names
+
 ### Patch (10 September 2024 v6.1.1)
 - Fix for issue where uploading data while no studies were excluded, caused the sensitivity analysis to throw an error due to the data not updating properly.
 
