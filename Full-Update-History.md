@@ -1,3 +1,10 @@
+### Minor update (29 January 2025 v6.2.1)
+ - Improved the nodesplit plot download
+ - Fixed the regression plot for binary covariates
+ - The regression plot is now hidden when options are changed, until the options are changed back or the model is re-run
+ - Updated google analytics
+ - Improved the meta-regression descriptive plot
+
 ### Minor update (18 October 2024 v6.2.0)
  - New feature: summary forest plot as part of the frequentist analysis output
  - Nodesplit model results are now presented as a plot with estimates being presented on the user-selected scale
