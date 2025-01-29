@@ -4,6 +4,7 @@
  - The regression plot is now hidden when options are changed, until the options are changed back or the model is re-run
  - Updated google analytics
  - Improved the meta-regression descriptive plot
+ - Fixed some downloads that were not working
 
 ### Minor update (18 October 2024 v6.2.0)
  - New feature: summary forest plot as part of the frequentist analysis output
