@@ -1,3 +1,9 @@
+### Minor update (11 March 2025 v6.3.0)
+ - Removed the limit of 6 arms per study in the frequentist analysis.
+ - Removed the sizing of circles by contribution in the regression plot.
+ - Fixed a bug in the study-level forest plot where the last treatment effect was partially cut off.
+ - Bayesian analysis outputs are now cleared when options are changed.
+
 ### Minor update (29 January 2025 v6.2.1)
  - Improved the nodesplit plot download
  - Fixed the regression plot for binary covariates
