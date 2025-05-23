@@ -1,3 +1,8 @@
+### Minor update (27 May 2025 v6.4.0)
+ - Added trace and posterior density plots to Bayesian output.
+ - Added MCMC details such as prior distributions and number of iterations.
+ - Set seeds for Bayesian models so that results are reproducible.
+
 ### Minor update (11 March 2025 v6.3.0)
  - Removed the limit of 6 arms per study in the frequentist analysis.
  - Removed the sizing of circles by contribution in the regression plot.
