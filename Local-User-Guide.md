@@ -7,53 +7,11 @@ This guide is designed to for users who wish to run MetaInsight on their own mac
 1. Download and install R from [CRAN](https://cran.r-project.org/). This must be version 4.0 or later.
 2. Download and install [RStudio](https://posit.co/download/rstudio-desktop/) (free version).
 3. Download and install the latest version of [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Windows/) (or [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Mac%20OS%20X/) if using a Mac).
-4. The MetaInsight app requires a number of R packages to run. Open RStudio and copy and paste the following code chunk into the console:
+4. The MetaInsight app uses `{renv}` to manage the packages that are required to to run. Open RStudio and copy and paste the following code chunk into the console to install those packages:
 
 ```
-install.packages("remotes")
-remotes::install_github("audrey-b/BUGSnet")
-
-install.packages("bnma")
-install.packages("BUGSnet")
-install.packages("combinat")
-install.packages("cookies")
-install.packages("cowplot")
-install.packages("data.table")
-install.packages("data.tree")
-install.packages("dplyr")
-install.packages("future")
-install.packages("jsonlite")
-install.packages("knitr")
-install.packages("gemtc")
-install.packages("ggiraphExtra")
-install.packages("ggplot2")
-install.packages("ggrepel")
-install.packages("glue")
-install.packages("lubridate")
-install.packages("magick")
-install.packages("matrixcalc")
-install.packages("MCMCvis")
-install.packages("metafor")
-install.packages("netmeta")
-install.packages("patchwork")
-install.packages("plotly")
-install.packages("plotrix")
-install.packages("plyr")
-install.packages("promises")
-install.packages("R.utils")
-install.packages("R6")
-install.packages("rio")
-install.packages("shiny")
-install.packages("shinyalert")
-install.packages("shinyAce")
-install.packages("shinyBS")
-install.packages("shinycssloaders")
-install.packages("shinydashboard")
-install.packages("shinyjs")
-install.packages("shinyWidgets")
-install.packages("stringr")
-install.packages("rmarkdown")
-install.packages("tidyr")
+install.packages("renv")
+renv::restore()
 ```
 
 It will take some time to install all the packages; while R is still working, a red ‘Stop’ symbol will appear within the console. Wait until this disappears before moving to the next step.
