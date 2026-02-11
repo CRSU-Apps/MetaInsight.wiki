@@ -1,3 +1,6 @@
+### Minor update (09 Feb 2026 v6.4.1)
+ - Added a banner advertising, and with a link to, version 7.0.0 beta.
+
 ### Minor update (27 May 2025 v6.4.0)
  - Added trace and posterior density plots to Bayesian output.
  - Added MCMC details such as prior distributions and number of iterations.
