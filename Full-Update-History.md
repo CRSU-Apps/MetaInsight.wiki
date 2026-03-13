@@ -1,3 +1,6 @@
+### Minor update (12 Mar 2026 v6.4.2)
+ - Fixed a rare bug where an initial value for tau^2 was not selected in the Bayesian NMA.
+
 ### Minor update (09 Feb 2026 v6.4.1)
  - Added a banner advertising, and with a link to, version 7.0.0 beta.
 
