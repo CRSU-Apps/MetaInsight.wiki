@@ -1,3 +1,11 @@
+### Major update (11 May 2026 v7.0.0)
+- The interface has been redesigned but all functionality has been retained
+- Analyses are now reproducible outside of the app - once you have conducted an analysis, you can download a document which reproduces the analysis.
+- Analyses can be saved and loaded at any point by downloading a file which you can upload at a later date to restore the app
+- Plot downloads have been improved - choose your preferred format in one location for all downloads, and downloads now maatch what is shown in the app more consistently 
+- All models update automatically when parameters are changed
+- The app is now available as a package on CRAN and can be installed using `install.packages("metainsight")` and then opened using `library(metainsight)` and `run_metainsight()`
+
 ### Minor update (12 Mar 2026 v6.4.2)
  - Fixed a rare bug where an initial value for tau^2 was not selected in the Bayesian NMA.
 
